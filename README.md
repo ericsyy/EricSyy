@@ -9,7 +9,7 @@
 * 😇 Still studying hard
 * 🌈 Want to make friends
 
-**This is my blog:** [https://ericsyy.github.io](https://blog.erics.pp.ua/)
+**This is my blog:** [https://blog.erics.pp.ua](https://blog.erics.pp.ua/)
 
 
 [![Contribution Stats](https://github-contribution-stats.vercel.app/api/?username=ericsyy)](https://github.com/LordDashMe/github-contribution-stats/)
